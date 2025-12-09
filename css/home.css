@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar {
+      background-color: #f7f9fb; 
+      padding: 10px 40px;
+    }
+     .navbar-brand img {
+      height: 90px;      
+      width: 200px;
+    }
+    .navbar-brand h5{
+        margin-left: 30px;
+        font-size: 28px;
+        color: black;
+        margin-top: -18px;
+        font-family:  'Cinzel Decorative', serif;
+         font-weight: 700;
+      letter-spacing: 1px;
+     background: linear-gradient(90deg, #00b09b, #ff8800);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: uppercase;
+
+    }
+    .btn-login {
+      border: 1px solid red;
+      color: red;
+      background-color: transparent;
+    }
+    .btn-login:hover {
+      background-color: red;
+      color: white;
+    }
+    .div2{
+      margin-left: 950px;
+    }
+    .section-form div{
+    display: flex;
+    justify-content: center;
+    }
+    .section-form div .form-select{
+      width: 350px;
+    }
+    .section-form div input{
+        width: 600px;
+        margin: 0 30px;
+       
+    }
+    .btn-dark{
+      width: 150px;
+    }
+    .container h2{
+      font-size: 45px;
+       font-family:  'Cinzel Decorative', serif;
+         font-weight: 700;
+      letter-spacing: 1px;
+     background: linear-gradient(90deg, #47f4e0, #ff8800);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: uppercase;
+    }
+     .card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border: 2px rgb(36, 195, 179) solid;
+     box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+
+
+    }
+    .card-img-top {
+      height: 270px;
+      object-fit: cover;
+    }
+   .fa-heart{
+    font-size: 20px;
+   }
+   
+    .card-footer {
+      background: white;
+      border-top: none;
+    }
+
+  .cart-sidebar {
+    width: 350px;
+    height: 100%;
+    background: #fff;
+    position: fixed;
+    top: 0;
+    right: -350px;
+    transition: 0.4s;
+    z-index: 2000;
+    box-shadow: -3px 0 10px rgba(0,0,0,0.1);
+    overflow-y: auto;
+  }
+  .cart-sidebar.open { right: 0; }

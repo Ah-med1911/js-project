@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar {
+      background-color: #f7f9fb; 
+      padding: 10px 40px;
+    }
+     .navbar-brand img {
+      height: 90px;      
+      width: 200px;
+    }
+    .navbar-brand h5{
+        margin-left: 30px;
+        font-size: 28px;
+        color: black;
+        margin-top: -18px;
+        font-family:  'Cinzel Decorative', serif;
+         font-weight: 700;
+      letter-spacing: 1px;
+     background: linear-gradient(90deg, #00b09b, #ff8800);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: uppercase;
+
+    }
+    .btn-login {
+      border: 1px solid red;
+      color: red;
+      background-color: transparent;
+    }
+    .btn-login:hover {
+      background-color: red;
+      color: white;
+    }
+    .div2{
+      margin-left: 950px;
+    }
+    .section-form div{
+    display: flex;
+    justify-content: center;
+    }
+    .section-form div .form-select{
+      width: 350px;
+    }
+    .section-form div input{
+        width: 600px;
+        margin: 0 30px;
+       
+    }
+    .btn-dark{
+      width: 150px;
+    }
+    .container h2{
+      font-size: 45px;
+       font-family:  'Cinzel Decorative', serif;
+         font-weight: 700;
+      letter-spacing: 1px;
+     background: linear-gradient(90deg, #47f4e0, #ff8800);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: uppercase;
+    }
+    .x{
+      border-bottom: 1px solid black;
+    }
+    

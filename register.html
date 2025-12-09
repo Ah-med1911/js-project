@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Store</title>
+    <!--  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!--  -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!--  -->
+    <link rel="stylesheet" href="css/register.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar d-flex justify-content-between align-items-center">
+        <a class="navbar-brand" href="#">
+     
+          <img src="images/pngtree-colorful-glasses-logo-png-image_15443336.png" alt="ECLIPSE Jewelry Logo">
+           <h5><span>G</span>-lasses</h5>
+      </a>
+        
+</nav>
+
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card shadow-sm p-4 shadow-lg " style="width: 100%; max-width: 1100px; ">
+      <form id="registerForm">
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" class="form-control" id="firstName" placeholder="Enter first name">
+          </div>
+          <div class="col-md-6">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input type="text" class="form-control" id="lastName" placeholder="Enter last name">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="Enter email">
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" placeholder="Enter password">
+        </div>
+
+        <div class="d-grid mb-3">
+          
+          <button type="submit" class="btn btn-primary">Register</button>
+        </div>
+
+        <div class="text-center">
+          <small>Have an account? <a href="login.html">Login</a></small>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <script>
+  // عند إرسال الفورم
+  document.getElementById("registerForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // منع التحديث التلقائي للصفحة
+
+    // إظهار رسالة النجاح
+    alert("Account created successfully!");
+
+    // الانتقال إلى صفحة تسجيل الدخول
+    window.location.href = "login.html";
+  });
+</script>
+
+
+
+ <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/datastore.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

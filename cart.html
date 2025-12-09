@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Store</title>
+    <!--  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!--  -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!--  -->
+    <link rel="stylesheet" href="css/cart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar d-flex justify-content-between align-items-center">
+        <a class="navbar-brand" href="#">
+     
+          <img src="images/pngtree-colorful-glasses-logo-png-image_15443336.png" alt="ECLIPSE Jewelry Logo">
+           <h5><span>G</span>-lasses</h5>
+      </a>
+       <div class="d-flex align-items-center div2">
+    <span class="me-3" >Hello, Ahmed</span>
+    <a href="#" class="d-flex align-items-center me-4 text-decoration-none text-dark">
+      <i class="fa-solid fa-cart-shopping" style="font-size: 1.5rem; margin-left: 10px; color: rgb(43, 112, 250);"></i>
+      <span class="ms-1 fw-bold" style="color:rgb(48, 86, 251) ;">0</span>
+    </a>
+       </div>
+        <div>
+           <a href="index.html"><button class="btn btn-login">LogOut</button></a>  
+        </div>
+</nav>
+
+<div class="container py-5 x">
+  <h2 class="text-center mb-4 fw-bold"> Your Products</h2>
+  <div id="cartContent"></div>
+</div>
+ 
+<section class="container py-5">
+  <h2 class="text-center mb-4 fw-bold">Liked Products</h2>
+  <div id="likesContainer"></div>
+</section>
+
+
+<!-- <script>
+document.addEventListener('DOMContentLoaded', () => {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  const cartContent = document.getElementById("cartContent");
+
+  function renderCartPage(){
+    if(!cartContent) return;
+    cartContent.innerHTML = "";
+
+    if(cart.length === 0){
+      cartContent.innerHTML = "<p>Cart is empty</p>";
+      return;
+    }
+
+    cart.forEach((item, idx) => {
+      cartContent.innerHTML += `
+        <div class="card mb-3" data-index="${idx}">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-2">
+              <img src="${item.img}" class="img-fluid rounded-start">
+            </div>
+            <div class="col-md-6">
+              <div class="card-body">
+                <h5 class="card-title">${item.title}</h5>
+                <p class="card-text">$${item.price}</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="d-flex align-items-center">
+                <button class="btn btn-sm btn-secondary decrease me-1">-</button>
+                <span class="px-2 qty">${item.qty}</span>
+                <button class="btn btn-sm btn-secondary increase ms-1">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+
+    // Events for increase/decrease
+    document.querySelectorAll(".increase").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        cart[idx].qty += 1;
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCartPage();
+      });
+    });
+
+    document.querySelectorAll(".decrease").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        if(cart[idx].qty > 1){
+          cart[idx].qty -= 1;
+        } else {
+          cart.splice(idx, 1);
+        }
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCartPage();
+      });
+    });
+  }
+
+  renderCartPage();
+});
+</script> -->
+
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  // ===== CART =====
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  const cartContent = document.getElementById("cartContent");
+
+  function renderCartPage(){
+    if(!cartContent) return;
+    cartContent.innerHTML = "";
+
+    if(cart.length === 0){
+      cartContent.innerHTML = "<p>Cart is empty</p>";
+      return;
+    }
+
+    cart.forEach((item, idx) => {
+      cartContent.innerHTML += `
+        <div class="card mb-3" data-index="${idx}">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-2">
+              <img src="${item.img}" class="img-fluid rounded-start">
+            </div>
+            <div class="col-md-6">
+              <div class="card-body">
+                <h5 class="card-title">${item.title}</h5>
+                <p class="card-text">$${item.price}</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="d-flex align-items-center">
+                <button class="btn btn-sm btn-secondary decrease me-1">-</button>
+                <span class="px-2 qty">${item.qty}</span>
+                <button class="btn btn-sm btn-secondary increase ms-1">+</button>
+                <button class="btn btn-sm btn-danger ms-2 remove">Remove</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+
+    // Increase / Decrease buttons
+    document.querySelectorAll(".increase").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        cart[idx].qty += 1;
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCartPage();
+      });
+    });
+
+    document.querySelectorAll(".decrease").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        if(cart[idx].qty > 1){
+          cart[idx].qty -= 1;
+        } else {
+          cart.splice(idx, 1);
+        }
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCartPage();
+      });
+    });
+
+    // Remove button
+    document.querySelectorAll(".remove").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        cart.splice(idx, 1);
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCartPage();
+      });
+    });
+  }
+
+  renderCartPage();
+});
+
+  // ===== LIKES / FAVORITES =====
+  let likes = JSON.parse(localStorage.getItem('likes')) || [];
+  const likesContainer = document.getElementById("likesContainer");
+
+  function renderLikes() {
+    if(!likesContainer) return;
+    likesContainer.innerHTML = "";
+
+    if(likes.length === 0){
+      likesContainer.innerHTML = "<p class='text-center text-muted'>No liked products yet</p>";
+    }
+
+    likes.forEach((item, idx) => {
+      likesContainer.innerHTML += `
+        <div class="d-flex align-items-center border-bottom pb-2 mb-2" data-index="${idx}">
+          <img src="${item.img}" width="60" class="rounded me-2">
+          <div class="flex-grow-1">
+            <h6 class="m-0">${item.title}</h6>
+            <button class="btn btn-sm btn-danger remove-like mt-1">Remove</button>
+          </div>
+        </div>
+      `;
+    });
+
+    document.querySelectorAll(".remove-like").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        likes.splice(idx,1);
+        localStorage.setItem("likes", JSON.stringify(likes));
+        renderLikes();
+      });
+    });
+  }
+
+  renderLikes();
+
+</script>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/datastore.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

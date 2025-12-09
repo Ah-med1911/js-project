@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Store</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar d-flex justify-content-between align-items-center">
+    <a class="navbar-brand" href="#">
+      <img src="images/pngtree-colorful-glasses-logo-png-image_15443336.png" alt="ECLIPSE Jewelry Logo">
+      <h5><span>G</span>-lasses</h5>
+    </a>
+    <div class="d-flex align-items-center div2">
+      <span class="me-3">Hello, Ahmed</span>
+      <a href="#" class="d-flex align-items-center me-4 text-decoration-none text-dark">
+        <i class="fa-solid fa-cart-shopping" style="font-size: 1.5rem; margin-left: 10px; color: rgb(43, 112, 250);"></i>
+        <span id="cartCount" class="ms-1 fw-bold" style="color:rgb(48, 86, 251);">0</span>
+      </a>
+    </div>
+    <div>
+      <a href="index.html"><button class="btn btn-login">LogOut</button></a>
+    </div>
+  </nav>
+
+  <!-- Search Section -->
+  <section class="section-form container py-3">
+    <div>
+      <select name="" id="box" class="form-select">
+        <option value="product" selected>Search By Name</option>
+        <option value="price">Search By price</option>
+        <option value="category">Search By Category</option>
+      </select>
+      <input type="search" class="form-control" placeholder="Search">
+      <button class="btn btn-dark" type="button" aria-label="search">search</button>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="container py-5">
+    <h2 class="text-center mb-5 fw-bold">Our Products</h2>
+    <div class="row g-4">
+      <!-- Product cards start -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/download (1).jpeg" class="card-img-top" alt="Solar Edge">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Solar Edge</h5>
+            <p class="mb-1">Price: <strong>$200</strong></p>
+            <p class="text-muted">Category: men</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <i class="fa-solid fa-heart like-btn"></i>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <!-- Repeat other products (Product 2 to 9) similarly -->
+        <!-- Product 2 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/download (2).jpeg" class="card-img-top" alt="SunWave Shades">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">SunWave Shades</h5>
+          <p class="mb-1">Price: <strong>$150</strong></p>
+          <p class="text-muted">Category: men</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/download (3).jpeg" class="card-img-top" alt="Golden Vision">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">Golden Vision</h5>
+          <p class="mb-1">Price: <strong>$180</strong></p>
+          <p class="text-muted">Category: women</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/download (4).jpeg" class="card-img-top" alt="SkyLine Sunglasses">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">SkyLine Sunglasses</h5>
+          <p class="mb-1">Price: <strong>$220</strong></p>
+          <p class="text-muted">Category: women</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/download (5).jpeg" class="card-img-top" alt="Eclipse Frames">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">Eclipse Frames</h5>
+          <p class="mb-1">Price: <strong>$190</strong></p>
+          <p class="text-muted">Category: women</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/download (6).jpeg" class="card-img-top" alt="RayGuard">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">RayGuard</h5>
+          <p class="mb-1">Price: <strong>$170</strong></p>
+          <p class="text-muted">Category: men</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/download.jpeg" class="card-img-top" alt="Urban Eyes">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">Urban Eyes</h5>
+          <p class="mb-1">Price: <strong>$260</strong></p>
+          <p class="text-muted">Category: men</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/Lonnie Vintage Titanium Glasses Frame.jpeg" class="card-img-top" alt="LuxeShade">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">LuxeShade</h5>
+          <p class="mb-1">Price: <strong>$195</strong></p>
+          <p class="text-muted">Category: women</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="images/Temu：Shop like a Billionaire.jpeg" class="card-img-top" alt="CrystalView">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">CrystalView</h5>
+          <p class="mb-1">Price: <strong>$225</strong></p>
+          <p class="text-muted">Category: men</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <i class="fa-solid fa-heart like-btn"></i>
+          <button class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+      <!-- ... يمكنك إضافة كل المنتجات كما في كودك الأصلي -->
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div id="cartSidebar" class="cart-sidebar">
+    <h4 class="fw-bold px-3 pt-3">Your Cart</h4>
+    <div id="cartItems" class="p-3"></div>
+  <a href="cart.html" class="btn btn-primary w-100">View All Products</a>
+  </div>
+
+  <!-- Cart Sidebar CSS -->
+  <style>
+    .cart-sidebar {
+      width: 350px;
+      height: 100%;
+      background: #fff;
+      position: fixed;
+      top: 0;
+      right: -350px;
+      transition: 0.4s;
+      z-index: 2000;
+      box-shadow: -3px 0 10px rgba(0,0,0,0.1);
+      overflow-y: auto;
+    }
+    .cart-sidebar.open { right: 0; }
+  </style>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+
+  <!-- <script>
+  document.addEventListener('DOMContentLoaded', () => {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+  const cartCount = document.getElementById("cartCount");
+  const updateCartCount = () => {
+    const totalItems = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
+    if(cartCount) cartCount.textContent = totalItems;
+  };
+
+  const cartSidebar = document.getElementById("cartSidebar");
+  const cartItems = document.getElementById("cartItems");
+  const closeCart = document.getElementById("closeCart");
+  const cartButton = document.querySelector(".fa-cart-shopping");
+
+  // فتح الكارت
+  if(cartButton && cartSidebar){
+    cartButton.addEventListener("click", () => {
+      cartSidebar.classList.add("open");
+      renderCart();
+    });
+  }
+
+  // غلق الكارت
+  if(closeCart){
+    closeCart.addEventListener("click", () => {
+      cartSidebar.classList.remove("open");
+    });
+  }
+
+  // Add/Remove buttons
+  document.querySelectorAll(".card").forEach(card => {
+    const btn = card.querySelector("button");
+    const title = card.querySelector(".card-title").textContent;
+
+    const existing = cart.find(item => item.title === title);
+    if (existing) {
+      btn.textContent = "Remove from Cart";
+      btn.classList.remove("btn-primary");
+      btn.classList.add("btn-danger");
+    }
+
+    btn.addEventListener("click", () => {
+      const price = card.querySelector("strong").textContent.replace("$", "");
+      const img = card.querySelector("img").src;
+
+      const index = cart.findIndex(item => item.title === title);
+      if(index > -1){
+        cart.splice(index, 1);
+        btn.textContent = "Add to Cart";
+        btn.classList.add("btn-primary");
+        btn.classList.remove("btn-danger");
+      } else {
+        cart.push({ title, price, img, qty: 1 });
+        btn.textContent = "Remove from Cart";
+        btn.classList.remove("btn-primary");
+        btn.classList.add("btn-danger");
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+      renderCart();
+      updateCartCount();
+    });
+  });
+
+  function renderCart(){
+    if(!cartItems) return;
+    cartItems.innerHTML = "";
+    if(cart.length === 0){
+      cartItems.innerHTML = "<p class='text-center text-muted'>Cart is empty</p>";
+      return;
+    }
+
+    cart.forEach((item, idx) => {
+      cartItems.innerHTML += `
+        <div class="d-flex align-items-center border-bottom pb-2 mb-2" data-index="${idx}">
+          <img src="${item.img}" width="60" class="rounded me-2">
+          <div class="flex-grow-1">
+            <h6 class="m-0">${item.title}</h6>
+            <p class="m-0 text-muted">$${item.price}</p>
+            <div class="d-flex align-items-center mt-1">
+              <button class="btn btn-sm btn-secondary decrease me-1">-</button>
+              <span class="px-2 qty">${item.qty}</span>
+              <button class="btn btn-sm btn-secondary increase ms-1">+</button>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+
+    // Events for increase/decrease
+    document.querySelectorAll(".cart-sidebar .increase").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        cart[idx].qty += 1;
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCart();
+        updateCartCount();
+      });
+    });
+
+    document.querySelectorAll(".cart-sidebar .decrease").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        if(cart[idx].qty > 1){
+          cart[idx].qty -= 1;
+        } else {
+          cart.splice(idx, 1);
+        }
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCart();
+        updateCartCount();
+      });
+    });
+  }
+
+  updateCartCount(); // initial count
+});
+    
+
+  </script> -->
+ 
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  let likes = JSON.parse(localStorage.getItem('likes')) || [];
+
+  const cartCount = document.getElementById("cartCount");
+  const updateCartCount = () => {
+    const totalItems = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
+    if(cartCount) cartCount.textContent = totalItems;
+  };
+
+  const cartSidebar = document.getElementById("cartSidebar");
+  const cartItems = document.getElementById("cartItems");
+  const closeCart = document.getElementById("closeCart");
+  const cartButton = document.querySelector(".fa-cart-shopping");
+
+  // فتح الكارت
+  if(cartButton && cartSidebar){
+    cartButton.addEventListener("click", () => {
+      cartSidebar.classList.add("open");
+      renderCart();
+    });
+  }
+
+  // غلق الكارت
+  if(closeCart){
+    closeCart.addEventListener("click", () => {
+      cartSidebar.classList.remove("open");
+    });
+  }
+
+  // Add/Remove buttons
+  document.querySelectorAll(".card").forEach(card => {
+    const btn = card.querySelector("button");
+    const title = card.querySelector(".card-title").textContent;
+    const img = card.querySelector("img").src;
+    const price = card.querySelector("strong").textContent.replace("$", "");
+    const likeIcon = card.querySelector(".fa-heart"); // assuming you have fontawesome heart icon
+
+    // زر إضافة / إزالة من الكارت
+    const existing = cart.find(item => item.title === title);
+    if(existing){
+      btn.textContent = "Remove from Cart";
+      btn.classList.remove("btn-primary");
+      btn.classList.add("btn-danger");
+    }
+
+    btn.addEventListener("click", () => {
+      const index = cart.findIndex(item => item.title === title);
+      if(index > -1){
+        cart.splice(index,1);
+        btn.textContent = "Add to Cart";
+        btn.classList.add("btn-primary");
+        btn.classList.remove("btn-danger");
+      } else {
+        cart.push({title, img, price, qty:1});
+        btn.textContent = "Remove from Cart";
+        btn.classList.remove("btn-primary");
+        btn.classList.add("btn-danger");
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      renderCart();
+      updateCartCount();
+    });
+
+    // -------------------------
+    // Like / Heart system
+    // -------------------------
+    if(likeIcon){
+      if(likes.find(item => item.title === title)) likeIcon.style.color = "red";
+
+      likeIcon.addEventListener("click", () => {
+        const idx = likes.findIndex(item => item.title === title);
+        if(idx > -1){
+          likes.splice(idx,1);
+          likeIcon.style.color = "";
+        } else {
+          likes.push({title, img});
+          likeIcon.style.color = "red";
+        }
+        localStorage.setItem("likes", JSON.stringify(likes));
+      });
+    }
+  });
+
+  // -------------------------
+  // Render cart sidebar
+  // -------------------------
+  function renderCart(){
+    if(!cartItems) return;
+    cartItems.innerHTML = "";
+    if(cart.length === 0){
+      cartItems.innerHTML = "<p class='text-center text-muted'>Cart is empty</p>";
+      return;
+    }
+
+    cart.forEach((item, idx) => {
+      cartItems.innerHTML += `
+        <div class="d-flex align-items-center border-bottom pb-2 mb-2" data-index="${idx}">
+          <img src="${item.img}" width="60" class="rounded me-2">
+          <div class="flex-grow-1">
+            <h6 class="m-0">${item.title}</h6>
+            <p class="m-0 text-muted">$${item.price}</p>
+            <div class="d-flex align-items-center mt-1">
+              <button class="btn btn-sm btn-secondary decrease me-1">-</button>
+              <span class="px-2 qty">${item.qty}</span>
+              <button class="btn btn-sm btn-secondary increase ms-1">+</button>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+
+    // Events for increase/decrease
+    document.querySelectorAll(".cart-sidebar .increase").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        cart[idx].qty += 1;
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCart();
+        updateCartCount();
+      });
+    });
+
+    document.querySelectorAll(".cart-sidebar .decrease").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const parent = e.target.closest("[data-index]");
+        const idx = parent.getAttribute("data-index");
+        if(cart[idx].qty > 1){
+          cart[idx].qty -= 1;
+        } else {
+          cart.splice(idx, 1);
+        }
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCart();
+        updateCartCount();
+      });
+    });
+  }
+
+  // -------------------------
+  // Product Search / Filter
+  // -------------------------
+  const searchInput = document.querySelector('.form-control[type="search"]');
+  const searchType = document.getElementById('box');
+  const searchButton = document.querySelector('.btn.btn-dark');
+  const productCards = document.querySelectorAll('.card');
+
+  function filterProducts(){
+    const query = searchInput.value.toLowerCase().trim();
+    const type = searchType.value;
+    let found = false;
+
+    productCards.forEach(card => {
+      const title = card.querySelector('.card-title').textContent.toLowerCase();
+      const price = card.querySelector('.mb-1 strong').textContent.toLowerCase();
+      const category = card.querySelector('.text-muted').textContent.toLowerCase();
+
+      let match = false;
+      if(type === 'product' && title.includes(query)) match = true;
+      else if(type === 'price' && price.includes(query.replace('$',''))) match = true;
+      else if(type === 'category' && category.includes(query)) match = true;
+
+      if(match || query === ""){
+        card.parentElement.style.display = 'block';
+        found = true;
+      } else {
+        card.parentElement.style.display = 'none';
+      }
+    });
+
+    const noResult = document.getElementById('noResult');
+    if(!found && query !== ""){
+      if(!noResult){
+        const message = document.createElement('p');
+        message.id = 'noResult';
+        message.textContent = '❌ لا توجد نتائج مطابقة';
+        message.className = 'text-center text-danger fw-bold mt-3';
+        document.querySelector('.container.py-5').appendChild(message);
+      }
+    } else if(noResult){
+      noResult.remove();
+    }
+  }
+
+  if(searchInput) searchInput.addEventListener('input', filterProducts);
+  if(searchButton) searchButton.addEventListener('click', filterProducts);
+
+  updateCartCount(); // initial count
+});
+</script>
+
+</body>
+</html>
